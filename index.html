@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sylhet Divisional Association</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Sylhet Divisional Association</h1>
+    <p>University-based association of students from Sylhet Division</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#members">Members</a>
+    <a href="#events">Programs</a>
+    <a href="#notice">Notices</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Sylhet Divisional Association is a university-based association consisting of
+      students from different departments. We work together to organize programs,
+      meetings, and social activities for our members.
+    </p>
+  </section>
+
+  <!-- Members -->
+  <section id="members">
+    <h2>Members</h2>
+
+    <label for="department">Filter by Department:</label>
+    <select id="department" onchange="filterMembers()">
+      <option value="all">All</option>
+      <option value="Statistics">Statistics</option>
+      <option value="CSE">CSE</option>
+      <option value="Economics">Economics</option>
+    </select>
+
+    <ul id="memberList">
+      <li data-dept="Statistics">Rahim – 2021 – Statistics</li>
+      <li data-dept="CSE">Karim – 2022 – CSE</li>
+      <li data-dept="Economics">Hasan – 2023 – Economics</li>
+      <li data-dept="Statistics">Nabila – 2022 – Statistics</li>
+    </ul>
+  </section>
+
+  <!-- Events -->
+  <section id="events">
+    <h2>Programs & Events</h2>
+    <ul>
+      <li>Freshers Reception – March 2025</li>
+      <li>Iftar Mahfil – April 2025</li>
+      <li>Annual Picnic – December 2025</li>
+    </ul>
+  </section>
+
+  <!-- Notice -->
+  <section id="notice">
+    <h2>Notices</h2>
+    <p>📢 General meeting will be held next Friday at 4 PM.</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: sylhetassociation@email.com</p>
+    <p>Facebook: Sylhet Divisional Association</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Sylhet Divisional Association</p>
+  </footer>
+
+  <!-- JS link -->
+  <script src="script.js"></script>
+</body>
+</html>
+
